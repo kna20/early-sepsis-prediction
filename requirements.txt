@@ -4,7 +4,9 @@ matplotlib
 seaborn
 scikit-learn
 xgboost
+torch
+shap
+joblib
 jupyter
 beautifulsoup4
 requests
-
