@@ -225,3 +225,12 @@ training_setA/
 training_setB/
 *.psv
 *.zip
+
+
+# Saved models and notebook outputs (regenerated when the notebooks run)
+*.pkl
+*.joblib
+*.pt
+13_outputs/
+14_outputs/
+15_outputs/
